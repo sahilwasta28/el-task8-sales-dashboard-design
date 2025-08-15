@@ -1,6 +1,6 @@
 SuperStore Analysis Insights : 
 
-West region leads in sales: 
+1. West region leads in sales: 
 
    With 75K in sales, the West region outperforms others, while Central has the lowest sales at 55K.
 
