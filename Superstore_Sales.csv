@@ -1,0 +1,251 @@
+Order Date,Region,Category,Sales,Profit
+04-05-2025,Central,Office Supplies,69.35,591.8
+05-08-2025,East,Technology,1994.37,504.2
+02-03-2024,South,Office Supplies,1693.82,244.97
+26-02-2024,East,Furniture,580.33,-24.55
+07-05-2025,South,Office Supplies,1596.96,723.66
+06-09-2023,South,Office Supplies,1915.88,-111.4
+01-05-2024,Central,Furniture,579.81,465.92
+20-03-2024,South,Furniture,119.14,152.9
+16-07-2024,South,Technology,1075.9,-140.47
+01-12-2023,West,Technology,870.79,-284.98
+20-03-2024,West,Technology,1087.28,605.21
+08-12-2024,Central,Technology,214.77,508.52
+05-06-2025,South,Office Supplies,1000.09,-9.4
+05-03-2024,Central,Office Supplies,126.41,-53.14
+14-11-2023,South,Office Supplies,1693.35,545.27
+07-04-2025,Central,Office Supplies,1658.74,458.06
+16-02-2024,South,Furniture,859.04,411.65
+09-02-2024,East,Office Supplies,709.94,619.22
+30-07-2025,East,Technology,1878.21,656.45
+08-03-2024,South,Technology,1379.84,318.82
+04-02-2025,East,Furniture,854.83,684.4
+14-09-2024,South,Furniture,752.34,567.7
+12-09-2023,Central,Furniture,1114.43,-89.51
+11-03-2024,West,Furniture,1521.76,376.63
+30-09-2023,East,Furniture,332.69,585.78
+04-11-2024,West,Technology,414.12,405.54
+22-04-2025,Central,Office Supplies,265.17,630.04
+04-01-2025,Central,Furniture,1009.77,331.67
+19-09-2023,Central,Technology,310.46,-126
+16-06-2025,West,Office Supplies,1433.7,647.71
+28-03-2025,West,Office Supplies,714.91,-222.39
+10-08-2025,West,Office Supplies,175.34,228.98
+01-12-2023,West,Technology,1586.16,720.76
+13-07-2025,West,Furniture,57.53,581.78
+22-04-2024,West,Furniture,1506.12,718.96
+29-07-2025,South,Technology,175.46,195.9
+27-05-2025,South,Technology,1336.66,368.96
+19-03-2024,East,Office Supplies,1893.64,123.57
+25-05-2025,South,Technology,916.18,-167.99
+18-12-2023,South,Technology,1209.45,232.61
+23-07-2024,Central,Office Supplies,1678,249.01
+09-02-2025,South,Office Supplies,800.15,750.98
+17-09-2024,East,Furniture,469.15,-239.32
+27-06-2024,West,Technology,1276.61,269.63
+04-04-2024,Central,Furniture,1196.91,-107.45
+30-09-2024,South,Office Supplies,112.92,626.29
+18-01-2024,West,Technology,350.85,3.74
+03-11-2023,East,Office Supplies,1908.71,0.94
+22-01-2025,West,Technology,690.87,632.16
+07-05-2024,South,Office Supplies,832.86,457.64
+22-02-2025,West,Technology,1970.61,285.27
+02-04-2025,South,Furniture,1282.73,-250.75
+22-12-2023,South,Technology,1254.33,308.36
+20-11-2024,Central,Furniture,1760.95,-106.49
+14-04-2025,Central,Technology,123.82,-253.44
+30-10-2024,Central,Furniture,1385.83,549.34
+20-09-2023,Central,Technology,77.88,642.34
+23-11-2023,East,Technology,642.76,475.22
+27-01-2024,South,Office Supplies,1738.23,676.74
+21-01-2025,South,Furniture,1117.96,567.53
+28-03-2025,South,Furniture,906.37,773.17
+16-09-2024,Central,Office Supplies,1182.74,300.01
+04-09-2024,Central,Office Supplies,1622.74,588.82
+16-03-2025,South,Office Supplies,978.92,-30.27
+01-09-2024,West,Office Supplies,1224.08,105.86
+22-10-2023,South,Furniture,1027.87,323.35
+03-10-2023,Central,Office Supplies,564.66,-31.85
+08-07-2025,West,Office Supplies,573.88,134.51
+11-10-2024,West,Furniture,1505.61,-87.35
+29-05-2025,South,Technology,912,184.91
+15-03-2025,South,Furniture,1316.62,462.49
+08-07-2025,Central,Office Supplies,1347.31,335.12
+25-05-2024,West,Technology,796.13,525.07
+29-07-2025,East,Furniture,1472.88,-37.3
+25-05-2024,South,Office Supplies,839.73,318.56
+13-04-2025,West,Office Supplies,1852.46,89.22
+11-07-2024,South,Office Supplies,1164.65,191.88
+03-06-2024,East,Furniture,174.91,349.03
+03-07-2024,West,Technology,951.06,661.71
+07-08-2025,South,Furniture,973.42,775.54
+09-12-2023,West,Office Supplies,1362.93,608.85
+17-06-2024,South,Furniture,1827.75,-142.63
+20-11-2024,East,Technology,1886.29,-282.62
+20-06-2025,Central,Technology,1470.06,274.54
+20-10-2023,South,Office Supplies,1615.26,183.82
+11-09-2024,South,Technology,1710.32,-278.3
+12-09-2024,South,Technology,641.54,-153.92
+04-12-2024,South,Office Supplies,68.82,544.87
+04-11-2024,East,Furniture,188.01,748.03
+29-03-2024,East,Furniture,1376.1,-169.33
+25-01-2024,West,Technology,1073.92,562.79
+12-08-2025,West,Furniture,486.49,286.05
+27-12-2024,East,Office Supplies,1486.04,66.5
+12-04-2025,South,Office Supplies,1077.97,450.89
+09-08-2025,South,Technology,1924.05,-120.47
+11-11-2024,East,Technology,1636.11,401.21
+30-08-2023,Central,Furniture,1164.07,-190.11
+26-09-2024,West,Technology,1686.15,85.26
+26-03-2024,West,Technology,532.93,448.93
+21-03-2025,West,Technology,1422.29,-230.63
+06-03-2025,South,Technology,360.24,317.23
+31-10-2023,East,Furniture,108.74,632.48
+06-09-2024,South,Furniture,499.3,143.72
+10-02-2025,Central,Technology,830.11,391.94
+14-08-2024,South,Office Supplies,802.57,-240
+30-01-2025,West,Office Supplies,1170.09,-69.1
+28-12-2024,South,Technology,1295.63,794.14
+26-10-2024,Central,Furniture,1519.88,693.99
+10-09-2024,South,Office Supplies,1982.46,136.52
+25-03-2024,East,Office Supplies,1303.29,708.37
+16-11-2024,Central,Furniture,1331.32,342.5
+25-01-2025,East,Furniture,1290.97,98.61
+22-01-2024,Central,Technology,1355.07,757.81
+06-12-2024,South,Furniture,1029.92,211.24
+03-08-2024,East,Furniture,544.48,75.62
+03-11-2023,East,Technology,587.25,247.48
+20-06-2024,West,Office Supplies,1847.21,612.36
+22-08-2024,South,Furniture,1536.04,720.94
+02-05-2025,South,Technology,565.28,750.98
+04-06-2024,West,Technology,1396.18,417.48
+01-03-2024,East,Office Supplies,1697.68,-67.5
+14-04-2025,East,Technology,556.04,-89.02
+01-03-2024,Central,Furniture,788.13,-144.54
+25-05-2025,West,Office Supplies,1484.94,690.52
+25-03-2024,East,Furniture,1634.06,658.32
+30-03-2024,West,Technology,645.84,379.58
+29-04-2025,West,Office Supplies,756.24,-52.58
+07-12-2024,South,Furniture,1630.82,-114.28
+12-10-2023,South,Technology,377.37,-225.57
+02-10-2023,East,Office Supplies,243.32,181.27
+04-08-2025,South,Technology,982.79,-115.08
+10-02-2025,East,Furniture,856.63,-147.77
+19-12-2023,Central,Furniture,481.62,574.84
+08-12-2024,East,Office Supplies,344.61,641.1
+04-11-2024,East,Furniture,1656.15,684.68
+22-09-2023,East,Furniture,1180.05,-211.42
+27-01-2024,Central,Office Supplies,1496.78,384.25
+21-07-2024,Central,Technology,1247.56,673.18
+26-05-2024,West,Office Supplies,562.8,64.79
+25-02-2025,Central,Office Supplies,529.35,-281.18
+24-08-2024,West,Technology,1262.82,15.18
+15-07-2024,East,Office Supplies,309.99,73.85
+05-11-2023,East,Office Supplies,807.96,361.82
+06-09-2024,East,Furniture,1359.55,380.2
+21-09-2024,West,Technology,1763.46,770.65
+23-04-2025,South,Office Supplies,1059.33,691.48
+12-08-2024,Central,Office Supplies,1524.16,703.57
+27-10-2023,West,Office Supplies,681.61,-240.91
+21-11-2024,West,Technology,1621.56,167.34
+14-08-2025,Central,Furniture,345.27,-299.59
+05-12-2024,Central,Furniture,740.56,436.72
+08-02-2025,West,Technology,1734.33,-279.03
+06-01-2025,Central,Office Supplies,405.3,136.23
+13-08-2024,Central,Furniture,608.9,-169.18
+27-07-2025,West,Furniture,1795.13,177.82
+11-03-2025,West,Office Supplies,557.16,18.38
+24-06-2025,West,Technology,1876.99,282.56
+10-06-2024,East,Office Supplies,491.36,-203.32
+23-12-2024,South,Furniture,569.3,477.99
+24-03-2025,West,Technology,907.82,52.38
+19-06-2025,Central,Furniture,1506.11,-178.82
+01-04-2024,West,Technology,1659.22,354.38
+01-05-2025,East,Office Supplies,912.24,735.18
+15-06-2025,East,Office Supplies,910.36,700.86
+08-11-2024,West,Furniture,1062.14,13.63
+04-01-2025,South,Furniture,743.16,661.94
+21-11-2024,West,Office Supplies,305.57,-270.92
+23-06-2025,Central,Technology,412.66,-216.77
+10-04-2024,South,Office Supplies,1327.47,67.65
+25-01-2025,South,Technology,1048.29,394.56
+07-11-2024,East,Furniture,912.51,795.68
+21-03-2024,West,Furniture,1930.47,24.64
+16-09-2024,South,Office Supplies,850.25,281.39
+20-12-2023,East,Office Supplies,1742.92,423.18
+18-02-2025,South,Office Supplies,295.39,551.86
+23-11-2023,West,Furniture,779.48,-207.89
+20-09-2024,South,Furniture,381.54,-116.9
+31-08-2023,West,Technology,1539.91,170.5
+14-11-2024,East,Technology,566.01,551.47
+15-12-2023,South,Office Supplies,1690.54,54.29
+10-05-2024,East,Furniture,1510.04,222.85
+26-03-2024,South,Technology,791.14,46.83
+07-04-2025,South,Furniture,283.67,82.35
+26-11-2024,Central,Technology,1113.2,533.7
+08-11-2024,East,Technology,713.67,460.05
+06-08-2024,Central,Furniture,137.33,-11.82
+18-10-2023,West,Furniture,1361.82,8.93
+24-01-2025,West,Office Supplies,1300.54,39.58
+08-03-2025,East,Technology,1059.9,468.54
+03-10-2023,West,Technology,1816.76,766.37
+23-06-2025,West,Technology,297.77,-203.45
+26-06-2024,East,Office Supplies,1180.73,576.23
+27-02-2024,East,Furniture,1678.77,368.17
+02-03-2024,East,Furniture,1973,-128.99
+02-08-2025,Central,Technology,661.09,324.8
+01-10-2023,East,Technology,857.45,-215.91
+10-03-2025,West,Office Supplies,1204.86,608.47
+22-08-2024,West,Office Supplies,1096.82,630.53
+23-09-2024,Central,Furniture,971.31,702.17
+03-06-2024,West,Technology,386.27,228.06
+07-02-2025,West,Technology,1978.61,233.74
+25-08-2024,East,Furniture,743.85,291.17
+06-03-2025,South,Technology,1696.69,41.05
+25-05-2024,East,Technology,1891.14,-72.08
+11-03-2025,East,Office Supplies,310.16,366.45
+26-04-2025,Central,Furniture,1227.74,-183.78
+03-06-2025,Central,Office Supplies,1682.32,20.23
+22-03-2025,Central,Furniture,168.45,402.14
+12-01-2025,West,Office Supplies,389.61,690.07
+10-07-2024,East,Office Supplies,1605.39,-115.57
+19-10-2023,Central,Furniture,1688.23,639.22
+12-05-2024,East,Technology,1696.64,156.71
+10-03-2024,South,Technology,1344.43,123.93
+13-12-2023,South,Furniture,499.97,483.01
+16-03-2025,West,Office Supplies,997.67,476.58
+24-07-2025,Central,Office Supplies,988.19,-188.9
+03-10-2024,West,Office Supplies,574.63,116.42
+23-08-2024,Central,Office Supplies,491.22,-53.81
+05-02-2024,Central,Furniture,810.33,-64.62
+21-07-2025,West,Office Supplies,941.88,635.46
+31-08-2024,East,Furniture,1718.07,-257.71
+14-06-2024,West,Technology,991.47,200.16
+30-11-2023,West,Technology,960.56,23.71
+17-02-2025,Central,Technology,1263.37,589.65
+05-06-2024,Central,Technology,1783.43,729.26
+08-02-2024,East,Office Supplies,1042.94,-135
+27-07-2025,South,Office Supplies,126.99,305.97
+12-02-2024,South,Technology,665.88,-121.28
+16-05-2024,West,Furniture,455.15,620.5
+15-08-2023,Central,Office Supplies,1887.73,63.12
+17-12-2023,South,Technology,1626.22,229.84
+20-05-2025,East,Office Supplies,1764.12,493.91
+12-12-2023,West,Technology,338.74,372.75
+23-01-2024,South,Office Supplies,1068.69,-8.89
+16-04-2025,West,Technology,1446.64,539.08
+10-06-2024,West,Technology,470.37,-198.7
+28-03-2025,Central,Furniture,1242.51,2.26
+29-06-2025,East,Office Supplies,1288.5,609.6
+04-02-2024,Central,Technology,113.3,392.03
+27-05-2024,West,Technology,979.65,249.84
+01-07-2025,East,Technology,679.56,34.9
+11-03-2024,Central,Technology,1920.33,226.49
+22-06-2024,East,Furniture,1437.2,280.45
+18-06-2025,West,Furniture,332.27,197.06
+03-09-2023,West,Office Supplies,509.83,362.26
+04-01-2024,West,Office Supplies,240.74,321.88
+13-11-2024,Central,Office Supplies,1509.61,341.5
+11-01-2024,West,Technology,1696.75,267.89
+30-06-2024,South,Furniture,258.05,794.17
+29-08-2024,Central,Office Supplies,1108.17,591.34
